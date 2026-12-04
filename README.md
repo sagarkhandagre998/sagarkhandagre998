@@ -52,7 +52,7 @@
 
 ###
 
-<h4>Every system deserves a defender, and now that includes the AI agents running inside it.</h4>
+<h4>AI agents move fast. I make sure they move safely, within budget and on the record.</h4>
 <p align="left">
 ✨ Fixing bugs since my first "Hello World".<br>
 🎲 Fun fact: I enjoy diving into large codebases to understand how things work under the hood.<br>
