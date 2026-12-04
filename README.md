@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">Software Engineer / AI Security Engineer working where <b>AI meets infrastructure</b>. I help make enterprise AI <b>safe</b>, <b>accountable</b> and <b>cost-efficient</b>: governing what LLMs and AI agents can do, and keeping an eye on what they cost. Behind all of it is my passion for <b>automation</b>: if a rule matters, it should be enforced by a workflow, not by a reminder.</p>
+<p align="left">Software Engineer / AI Security Engineer working where <b>AI meets infrastructure</b>. I help make enterprise AI <b>safe</b>, <b>accountable</b> and <b>cost-efficient</b>: governing what LLMs and AI agents can do, and keeping an eye on what they cost. I'm also passionate about <b>automation</b> and contribute to open-source workflow orchestration.</p>
 
 ###
 
@@ -29,13 +29,11 @@
 
 ###
 
-<p align="left">Governance and cost control only work at scale when they run on their own. That's why I love <b>workflow orchestration</b>: turning policies, checks and reports into reliable, automated flows.</p>
+<p align="left">I love systems that make complex work run reliably on its own, so I contribute to open-source, event-driven <b>workflow orchestration</b>.</p>
 <p align="left">
-🔁 <b>Governance as workflows</b>: policy checks, approvals and audit trails that run automatically, not by hand<br>
-⚡ <b>Event-driven responses</b>: a budget alert, a blocked prompt or a policy breach starts a remediation flow on its own<br>
-💰 <b>Automated cost control</b>: scheduled spend reports, budget enforcement and attribution that need no spreadsheets<br>
-🤖 <b>Orchestrating AI agents</b>: multi-step LLM and agent workflows with retries, observability and guardrails built in<br>
-🏗️ <b>Under the hood</b>: I like digging into schedulers, executors and how workflows scale
+📝 <b>Declarative workflows</b>: flows written as code in YAML<br>
+⚡ <b>Event-driven triggers</b>: schedules, webhooks, file arrivals and messages<br>
+🧩 <b>Plugins</b>: connecting databases, cloud services and APIs in one flow
 </p>
 
 ###
