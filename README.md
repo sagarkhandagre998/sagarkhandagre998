@@ -23,20 +23,6 @@
 📜 <b>Compliance</b>: audit trails and human oversight for regulations like the EU AI Act
 </p>
 
-###
-
-<h2 align="left">Passionate about automation ⚙️</h2>
-
-###
-
-<p align="left">I love systems that make complex work run reliably on its own, so I contribute to open-source, event-driven <b>workflow orchestration</b>.</p>
-<p align="left">
-📝 <b>Declarative workflows</b>: flows written as code in YAML<br>
-⚡ <b>Event-driven triggers</b>: schedules, webhooks, file arrivals and messages<br>
-🧩 <b>Plugins</b>: connecting databases, cloud services and APIs in one flow
-</p>
-
-###
 
 <h2 align="left">Cloud native roots 🌱</h2>
 
