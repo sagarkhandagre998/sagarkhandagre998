@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">Software Engineer / AI Security Engineer working where <b>AI meets infrastructure</b>. I help make enterprise AI <b>safe</b>, <b>accountable</b> and <b>cost-efficient</b>: governing what LLMs and AI agents can do, and keeping an eye on what they cost. I'm also passionate about <b>automation</b> and contribute to open-source workflow orchestration.</p>
+<p align="left">I'm a final year undergraduate and SWE Intern working where <b>AI meets infrastructure</b>. I help make enterprise AI <b>safe</b>, <b>accountable</b> and <b>cost-efficient</b>: governing what LLMs and AI agents can do, and keeping an eye on what they cost. I'm also passionate about <b>automation</b> and contribute to open-source workflow orchestration.</p>
 
 ###
 
