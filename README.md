@@ -2,7 +2,7 @@
 
 <img width="3168" height="792" alt="AI Governance and Cost Optimization banner" src="https://github.com/user-attachments/assets/fe1b060e-281f-4965-a3c6-6b5be520e088" />
 
-<h2 align="left">I Build Guardrails, Cost Optimization &amp; Attribution for the Agentic AI Era 🛡️💰🤖</h2>
+<h3 align="left">I Build Guardrails, Cost Optimization &amp; Attribution for the Agentic AI Era 🛡️💰🤖</h3>
 
 ###
 
